@@ -1,5 +1,7 @@
 # Training Process Controller 使用说明
 
+> **本项目已更名为 EpochPilot。** 新仓库：https://github.com/Grove-vuslat/EpochPilot ；PyPI 包为 `epochpilot`（主程序）与 `epochpilot-sdk`（训练侧 SDK）。本仓库仅保留历史，不再更新。
+
 Training Process Controller 是一个 Windows 桌面训练控制器。你可以通过图形界面启动、暂停、继续和停止训练，查看 Loss 曲线、训练步数、进度与预计完成时间，并从检查点继续训练。
 
 本说明面向软件使用者，**不需要使用命令行**。
